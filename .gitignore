@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+results/
+*.jsonl
+*.npz
+.DS_Store
+.idea/
+.vscode/
